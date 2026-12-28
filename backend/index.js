@@ -10,7 +10,7 @@ import messageRouter from "./routes/message.routes.js"
 import { app, server } from "./socket/socket.js"
 
 const port = process.env.PORT || 8000
-const allowedOrigins = (process.env.FRONTEND_URL || "http://localhost:5173")
+const allowedOrigins = (process.env.FRONTEND_URL || "https://update-chatapp.onrender.com")
   .split(",")
   .map((origin) => origin.trim())
 
